@@ -1,0 +1,21 @@
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+*.json
+!package.json
+!package-lock.json
+*.joblib
+*.arff
+
+# Node
+node_modules/
+dist/
+.npm
+.vite
