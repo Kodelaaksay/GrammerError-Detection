@@ -78,7 +78,7 @@ class GrammarChecker:
         # Late import to prevent circular issues
         import joblib
         import pandas as pd
-        from ml_pipeline.feature_extraction import extract_features
+        from .ml_pipeline.feature_extraction import extract_features
         
         model_path = os.path.join(os.path.dirname(__file__), "ml_pipeline", "grammar_rf_model.joblib")
         ml_detector = None
